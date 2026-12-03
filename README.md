@@ -48,9 +48,11 @@ Device-specific kernels, KernelSU Next modules, and tools. Each repository has i
 
 ## Donations
 
-Bitcoin only — scan the QR with a wallet app, tap it on mobile, or copy the address.
+Scan the QR with a wallet app, tap it on mobile, or copy the address below.
 
 <a href="bitcoin:bc1qgluurc5gjs3v2qgtsg957k94vtcpe2mmn6hcwe"><img src="donations.png" alt="Bitcoin donation QR code for bc1qgluurc5gjs3v2qgtsg957k94vtcpe2mmn6hcwe" width="200" /></a>
+
+**Bitcoin**
 
 ```
 bc1qgluurc5gjs3v2qgtsg957k94vtcpe2mmn6hcwe
