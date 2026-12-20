@@ -12,7 +12,7 @@
 
 ## About
 
-<img src="assets/mascot.jpg" alt="The cyberspace7 mascot: a stitched-up, grinning dog head on a man in a black suit, wearing a hex-pattern tie" width="200" align="right" />
+<img src="assets/mascot.png" alt="The cyberspace7 mascot: a stitched-up, grinning dog head on a man in a black suit, wearing a hex-pattern tie" width="200" align="right" />
 
 cyberspace7 takes budget phones, tablets and salvaged boards, the kind nobody writes guides for, and makes them ours again. We unlock and root them, write custom kernels, strip out factory updaters, telemetry and carrier bloat, and document every step honestly so anyone can repeat it or undo it.
 
