@@ -1,3 +1,9 @@
+<div align="center">
+
+<a href="https://www.cyberspace7.org"><img src="assets/c7-logo.png" alt="cyberspace7 logo" width="260" /></a>
+
+</div>
+
 # cyberspace7
 
 > “The street finds its own use for things.”  
@@ -5,9 +11,13 @@
 
 [cyberspace7.org](https://www.cyberspace7.org) · [Android](#android) · [Software and experiments](#software-and-experiments) · [Support](#support)
 
+<img src="assets/mascot.png" alt="The cyberspace7 mascot: a stitched-up, grinning dog head on a man in a black suit, wearing a hex-pattern tie" width="200" align="right" />
+
 cyberspace7 is a place for making things, taking things apart, and seeing what else they can do.
 
 We work on whatever catches our interest: Android devices, Linux desktops, radio, games, graphics, and the occasional odd idea that deserves to exist. Some projects solve a specific problem; others are made because they’re fun, useful, or worth figuring out. The code, tools, and notes are here for anyone who wants to use them, learn from them, or build something different.
+
+<br clear="right" />
 
 ## Android
 
