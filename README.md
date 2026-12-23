@@ -68,6 +68,7 @@ Each repository has its own requirements, install steps and downloads. Read its 
 | Category | Project | What it does |
 | --- | --- | --- |
 | Radio / SDR | [deepdownlow](https://github.com/CyberspaceVii/deepdownlow) | HackRF One spectrum sweeper with signal ranking, band identification, FCC license lookups and JSON export. |
+| Graphics / image editing | [Curvaceous Clipper](https://github.com/CyberspaceVii/curvaceousclipper) | Local AI background and subject removal for GIMP, with editable masks and refinement brushes. |
 | Games | [XEvil (WebAssembly)](https://github.com/CyberspaceVii/xevil-wasm) | XEvil 2.1 beta in the browser via WebAssembly and an Xlib-on-SDL2 shim; single-player against the game's AI. |
 | | [Wheel of Misfortune](https://github.com/CyberspaceVii/wheel-of-misfortune) | Self-hosted spin-the-wheel party game for two adults (18+), with weighted dare wheels, an in-browser editor and text-to-speech. |
 | | [Wheel of Misfortune for Android](https://github.com/CyberspaceVii/wheel-of-misfortune-android) | The same game as a self-contained APK: offline, no server, no internet permission. |
