@@ -19,6 +19,8 @@ We work on whatever catches our interest: Android devices, Linux desktops, radio
 
 <br clear="right" />
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Reenie+Beanie&size=28&pause=1000&color=9D0C0C&multiline=true&repeat=false&width=435&lines=Carpe+the+diem+before+the+diem+carpes+you.;-c7)](https://git.io/typing-svg)
+
 ## Android
 
 Tools and modifications for devices we’ve worked with. Each repository has its own requirements and instructions; check the device model and read the project README before installing anything.
