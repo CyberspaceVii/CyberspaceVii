@@ -1,7 +1,6 @@
 <div align="center">
 
-<a href="https://www.cyberspace7.org"><img src="assets/c7-logo.png" alt="cyberspace7 logo" width="208" /></a>
-<img src="assets/red-visor.png" alt="Red visor artwork with the Cyberspace7.org wordmark" width="117" />
+<a href="https://www.cyberspace7.org"><img src="assets/c7-wordmark.png" alt="Cyberspace7.org" width="560" /></a>
 
 </div>
 
