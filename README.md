@@ -50,6 +50,7 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 
 ## Software and experiments
 
+- [What the Fugue?!](https://github.com/CyberspaceVii/wtf) — A command-line music generator that turns a number or a file into a stereo WAV, with optional two- and three-voice fugues.
 - [Nadia for Piper](https://github.com/CyberspaceVii/nadia-piper) — A soft, lower-pitched American English voice for Piper, trained on speech generated with Kokoro’s Nicole voice.
 - [Curvaceous Clipper](https://github.com/CyberspaceVii/curvaceousclipper) — Local AI background and subject removal for GIMP, with editable masks and refinement brushes.
 - [4ft3rd4rk](https://github.com/CyberspaceVii/4ft3rd4rk) — Winged toasters dive into a crimson tub. A screensaver for Plasma, GNOME, XScreenSaver, and Wayland compositors.
