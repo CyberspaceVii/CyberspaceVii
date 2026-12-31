@@ -9,7 +9,7 @@
 > “The street finds its own use for things.”  
 > — William Gibson
 
-[cyberspace7.org](https://www.cyberspace7.org) · [Android](#android) · [Software and experiments](#software-and-experiments) · [Support](#support)
+[cyberspace7.org](https://www.cyberspace7.org) · [Android](#android) · [Software and experiments](#software-and-experiments) · [Experiments / Absurdity](#experiments--absurdity) · [Support](#support)
 
 cyberspace7 is a place for making things, taking things apart, and seeing what else they can do.
 
@@ -50,7 +50,6 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 
 ## Software and experiments
 
-- [What the Fugue?!](https://github.com/CyberspaceVii/wtf) — A command-line music generator that turns a number or a file into a stereo WAV, with optional two- and three-voice fugues.
 - [Nadia for Piper](https://github.com/CyberspaceVii/nadia-piper) — A soft, lower-pitched American English voice for Piper, trained on speech generated with Kokoro’s Nicole voice.
 - [Curvaceous Clipper](https://github.com/CyberspaceVii/curvaceousclipper) — Local AI background and subject removal for GIMP, with editable masks and refinement brushes.
 - [4ft3rd4rk](https://github.com/CyberspaceVii/4ft3rd4rk) — Winged toasters dive into a crimson tub. A screensaver for Plasma, GNOME, XScreenSaver, and Wayland compositors.
@@ -58,6 +57,11 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 - [XEvil for the web](https://github.com/CyberspaceVii/xevil-wasm) — XEvil 2.1 beta in the browser, via WebAssembly and an Xlib-on-SDL2 shim.
 - [Wheel of Misfortune](https://github.com/CyberspaceVii/wheel-of-misfortune) — A self-hosted spin-the-wheel party game for two adults, with an editor and text-to-speech.
 - [Wheel of Misfortune for Android](https://github.com/CyberspaceVii/wheel-of-misfortune-android) — The game as an offline Android app, with no server or internet permission required.
+
+## Experiments / Absurdity
+
+- [mfnboom](https://github.com/CyberspaceVii/mfnboom) — An ASCII drum machine. The kick pumps water over a ledge. A splash in a bucket plays the snare.
+- [What the Fugue?!](https://github.com/CyberspaceVii/wtf) — A command-line music generator that turns a number or a file into a stereo WAV, with optional two- and three-voice fugues.
 
 ## Support
 
