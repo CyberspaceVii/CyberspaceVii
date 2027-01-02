@@ -64,6 +64,7 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 
 ## Experiments / Absurdity
 
+- [Morbus Pro Arte](https://github.com/CyberspaceVii/morbusproarte) — Illustrated joke badges for your GitHub README, and a picker that lines them up into one SVG.
 - [mfnboom](https://github.com/CyberspaceVii/mfnboom) — An ASCII drum machine. The kick pumps water over a ledge. A splash in a bucket plays the snare.
 - [What the Fugue?!](https://github.com/CyberspaceVii/wtf) — A command-line music generator that turns a number or a file into a stereo WAV, with optional two- and three-voice fugues.
 
