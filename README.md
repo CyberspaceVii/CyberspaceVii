@@ -21,6 +21,10 @@ We work on whatever catches our interest: Android devices, Linux desktops, radio
 
 Tools and modifications for devices we’ve worked with. Each repository has its own requirements and instructions; check the device model and read the project README before installing anything.
 
+### Amazon Fire HD 10 (9th gen, 2019)
+
+- [Hack to the Future](https://github.com/CyberspaceVii/hack-to-the-future-maverick) — LineageOS 24 (Android 17) on a mainline Linux 6.12 kernel, with an optional KernelSU Next root kernel.
+
 ### Foxxd A67L Gen 2
 
 - [A67L G2 Kernel](https://github.com/CyberspaceVii/kernel-a67lg2) — Custom GKI kernel with KernelSU Next, SUSFS, and NoMount.
