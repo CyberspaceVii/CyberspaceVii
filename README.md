@@ -54,6 +54,7 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 
 ## Software and experiments
 
+- [Morbus Pro Arte](https://github.com/CyberspaceVii/morbusproarte) — A fork of skill-icons with illustrated README badges and a picker for arranging them into a single SVG.
 - [Nadia for Piper](https://github.com/CyberspaceVii/nadia-piper) — A soft, lower-pitched American English voice for Piper, trained on speech generated with Kokoro’s Nicole voice.
 - [Curvaceous Clipper](https://github.com/CyberspaceVii/curvaceousclipper) — Local AI background and subject removal for GIMP, with editable masks and refinement brushes.
 - [4ft3rd4rk](https://github.com/CyberspaceVii/4ft3rd4rk) — Winged toasters dive into a crimson tub. A screensaver for Plasma, GNOME, XScreenSaver, and Wayland compositors.
@@ -64,7 +65,6 @@ Tools and modifications for devices we’ve worked with. Each repository has its
 
 ## Experiments / Absurdity
 
-- [Morbus Pro Arte](https://github.com/CyberspaceVii/morbusproarte) — Illustrated joke badges for your GitHub README, and a picker that lines them up into one SVG.
 - [mfnboom](https://github.com/CyberspaceVii/mfnboom) — An ASCII drum machine. The kick pumps water over a ledge. A splash in a bucket plays the snare.
 - [What the Fugue?!](https://github.com/CyberspaceVii/wtf) — A command-line music generator that turns a number or a file into a stereo WAV, with optional two- and three-voice fugues.
 
